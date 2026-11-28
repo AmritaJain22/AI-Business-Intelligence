@@ -34,7 +34,7 @@ import {
   Bar,
 } from "recharts";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://ai-business-intelligence-65dt.onrender.com";
 
 const COLORS = [
   "#3B82F6",
